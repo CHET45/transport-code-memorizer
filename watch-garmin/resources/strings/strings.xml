@@ -1,0 +1,4 @@
+<strings>
+    <!-- Shown in the watch app list. Keep it short + Latin so it renders on the launcher. -->
+    <string id="AppName">RS Ticket</string>
+</strings>

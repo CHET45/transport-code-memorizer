@@ -1,0 +1,2 @@
+# Connect IQ build config. Products + sources are read from manifest.xml / the source folder.
+project.manifest = manifest.xml

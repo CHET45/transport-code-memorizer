@@ -1,0 +1,29 @@
+# ── Reverse-engineering corpus & working junk (intentionally NOT shared) ──
+/patch_work/
+/mobilly_src/
+/mobilly_js/
+/mobilly_extracted/
+/rspassenger/
+/phone_backups/
+/mobilly_api/
+/mobilly.apk
+*.apk
+*.idsig
+
+# ── Android build output & machine-local config (holds secrets) ──
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# ── Garmin watch build output & signing key ──
+watch-garmin/bin/
+developer_key
+*.pem
+
+# ── OS / editor ──
+.DS_Store
+Thumbs.db
+.vscode/

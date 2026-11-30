@@ -1,0 +1,10 @@
+# Build output
+bin/
+
+# Signing identity — private, never commit
+developer_key
+*.pem
+
+# Connect IQ / editor cruft
+*.iq
+.settings/

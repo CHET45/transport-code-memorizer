@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Connect IQ watch app that arms/activates a Mobilly city ticket via the phone companion.
+  The id below MUST stay byte-identical to GarminProtocol.WATCH_APP_ID on the Android side.
+-->
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application
+        entry="MobillyWatchApp"
+        id="432230f469ca49039a268ea5bbecdaea"
+        launcherIcon="@Drawables.LauncherIcon"
+        name="@Strings.AppName"
+        type="watch-app"
+        minApiLevel="3.1.0">
+
+        <!-- Connect IQ device ids (NOT "forerunnerNNN"). FR 965 = fr965, FR 955 = fr955.
+             There is no Forerunner 925 in Garmin's lineup (945 -> 955 -> 965). -->
+        <iq:products>
+            <iq:product id="fr965"/>
+            <iq:product id="fr955"/>
+        </iq:products>
+
+        <!-- Communications is required to message the paired phone companion app. -->
+        <iq:permissions>
+            <iq:uses-permission id="Communications"/>
+        </iq:permissions>
+
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>
